@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KuBgkPmDlKw?si=aTGpceRuKcXZ0u9L/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KuBgkPmDlKw/0.jpg)](https://www.youtube.com/watch?v=KuBgkPmDlKw)
 
 
 # OreForge
