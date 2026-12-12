@@ -1,5 +1,5 @@
 [![Release video](https://img.youtube.com/vi/KuBgkPmDlKw/0.jpg)](https://www.youtube.com/watch?v=KuBgkPmDlKw)
-* Click the picture above for the release video
+# Click the picture above for the release video
 
 # OreForge
 ## Mine (new) ores and forge them into strong pickaxes!
