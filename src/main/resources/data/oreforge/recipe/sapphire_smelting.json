@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": [
+    {
+      "item": "oreforge:sapphire_ore"
+    },
+    {
+      "item": "oreforge:deepslate_sapphire_ore"
+    }
+  ],
+  "result": {
+    "id": "oreforge:sapphire"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

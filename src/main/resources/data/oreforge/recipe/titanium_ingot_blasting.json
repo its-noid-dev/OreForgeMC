@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": [
+    {
+      "item": "oreforge:deepslate_titanium_ore"
+    },
+    {
+      "item": "oreforge:raw_titanium"
+    }
+  ],
+  "result": {
+    "id": "oreforge:titanium_ingot"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "oreforge:block/sapphire_ore"
+    }
+  }
+}

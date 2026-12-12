@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "oreforge:block/platinum_ore"
+    }
+  }
+}

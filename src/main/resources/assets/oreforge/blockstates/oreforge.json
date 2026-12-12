@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "oreforge:block/oreforge" },
+    "facing=east": { "model": "oreforge:block/oreforge", "y": 90 },
+    "facing=south": { "model": "oreforge:block/oreforge", "y": 180 },
+    "facing=west": { "model": "oreforge:block/oreforge", "y": 270 }
+  }
+}

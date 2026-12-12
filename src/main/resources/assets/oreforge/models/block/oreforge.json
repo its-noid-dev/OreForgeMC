@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "oreforge:block/oreforge_front",
+    "side": "oreforge:block/oreforge_side",
+    "top": "oreforge:block/oreforge_top"
+  }
+}

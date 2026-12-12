@@ -1,0 +1,14 @@
+{
+  "values": [
+    "oreforge:oreforge",
+    "oreforge:cobalt_ore",
+    "oreforge:deepslate_cobalt_ore",
+    "oreforge:sapphire_ore",
+    "oreforge:deepslate_sapphire_ore",
+    "oreforge:ruby_ore",
+    "oreforge:deepslate_ruby_ore",
+    "oreforge:deepslate_titanium_ore",
+    "oreforge:platinum_ore",
+    "oreforge:deepslate_platinum_ore"
+  ]
+}

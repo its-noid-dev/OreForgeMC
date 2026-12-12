@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["III", "CTC", "SSS"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:copper_ingot" },
+    "T": { "item": "minecraft:crafting_table" },
+    "S": { "item": "minecraft:smooth_stone" }
+  },
+  "result": { "id": "oreforge:oreforge", "count": 1 }
+}
